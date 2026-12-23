@@ -1,0 +1,13 @@
+Lab 10 - Data Processing Log
+
+1. Original dataset contained 1338 rows and 7 columns.
+
+2. One duplicate row was found and removed.
+
+3. No missing values were found, so no imputation was needed.
+
+4. Age and children columns were ensured to have integer data types.
+
+5. Categorical columns (sex, smoker, region) were encoded using one-hot encoding.
+
+6. The cleaned dataset was saved as insurance_cleaned.csv.
