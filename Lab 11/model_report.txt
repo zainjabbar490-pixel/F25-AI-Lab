@@ -1,0 +1,43 @@
+Lab 11 - Machine Learning Model
+
+Dataset: insurance_cleaned.csv
+
+Prediction Target: charges
+
+Model: Random Forest Regression
+
+Train-Test Split: 80/20
+
+Training Rows: 1069
+Testing Rows: 268
+
+Evaluation Results:
+
+MAE: 2631.95
+RMSE: 4696.32
+R-Squared: 0.880
+
+Result Interpretation:
+
+The Random Forest Regression model achieved
+an R-Squared score of approximately 0.88.
+It explains about 88% of the variation in
+insurance charges on the test dataset.
+
+MAE shows an average prediction error of
+approximately 2632.
+
+RMSE is approximately 4696, showing the
+effect of larger prediction errors.
+
+Limitation:
+
+The model was evaluated using one train-test
+split. Its performance may vary on new data.
+
+Possible Improvement:
+
+Cross-validation and hyperparameter tuning
+can be used to improve model performance.
+
+Saved Model: insurance_model.pkl
