@@ -1,0 +1,61 @@
+
+TITANIC SURVIVAL PREDICTION - PROJECT REPORT
+
+1. DATASET
+Dataset: Titanic train.csv
+Source: https://www.kaggle.com/competitions/titanic/data
+Total Records: 891
+Target Column: Survived
+
+2. FEATURE SELECTION
+Selected Features:
+Pclass, Sex, Age, SibSp, Parch, Fare, Embarked
+
+Target:
+Survived (0 = Not Survived, 1 = Survived)
+
+3. MISSING VALUE HANDLING
+Numerical missing values were filled using Median.
+Categorical missing values were filled using Most Frequent.
+Categorical features were encoded using One-Hot Encoding.
+Duplicate rows were removed.
+
+4. TRAIN-TEST SPLIT
+Training: 80%
+Testing: 20%
+Random State: 42
+Stratify: Yes
+
+5. MACHINE LEARNING MODELS
+Logistic Regression: max_iter=1000
+Decision Tree: random_state=42
+Random Forest: n_estimators=200, random_state=42
+SVM: Default Parameters
+
+6. MODEL ACCURACY
+Logistic Regression: [Enter actual accuracy]
+Decision Tree: [Enter actual accuracy]
+Random Forest: [Enter actual accuracy]
+SVM: [Enter actual accuracy]
+
+Best Model: [Enter actual best model]
+Best Test Accuracy: [Enter actual accuracy]
+
+7. MODEL SELECTION
+The model with the highest test accuracy was selected.
+The complete preprocessing and classification pipeline
+was saved using joblib.
+
+8. LIMITATIONS
+The model may not predict every passenger correctly.
+The dataset contains missing values and limited features.
+Model performance may vary on new passenger data.
+
+9. FLASK APPLICATION
+The Flask application loads titanic_best_model.pkl.
+Users enter passenger information through a web form.
+The saved pipeline generates survival predictions.
+Input validation handles invalid and missing values.
+
+10. SAVED MODEL
+titanic_best_model.pkl
