@@ -1,0 +1,17 @@
+Lab 9 - Prediction Dataset
+
+Dataset Name: Medical Cost Personal Dataset
+
+Source URL:
+https://www.kaggle.com/datasets/mirichoi0218/insurance
+
+Prediction Target:
+charges
+
+Candidate Input Features:
+age, sex, bmi, children, smoker, region
+
+Dataset Shape:
+1338 Rows and 7 Columns
+
+No machine learning model was trained.
