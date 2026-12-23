@@ -1,0 +1,28 @@
+Lab 12 - Flask Application Explanation
+
+Dataset:
+Medical Cost Personal Dataset
+
+Dataset Source:
+https://www.kaggle.com/datasets/mirichoi0218/insurance
+
+Model:
+Random Forest Regression
+
+The Flask application loads the saved
+insurance_model.pkl file using joblib.
+
+The user enters age, sex, BMI, children,
+smoker status and region through the web form.
+
+The application validates the input values
+and converts categorical values into numerical
+features using one-hot encoding.
+
+Pandas creates a DataFrame with the same
+feature columns used during model training.
+
+The model.predict() function generates
+the estimated insurance charges.
+
+Invalid inputs display helpful error messages.

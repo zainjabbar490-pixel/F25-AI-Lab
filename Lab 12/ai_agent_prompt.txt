@@ -1,0 +1,33 @@
+
+Create a Python Flask single-page web application for
+Insurance Charges Prediction.
+
+Requirements:
+
+1. Load the trained model using joblib from
+   insurance_model.pkl.
+
+2. Create input fields for age, sex, BMI, children,
+   smoker and region.
+
+3. Add a Predict button.
+
+4. Validate all user inputs and display helpful
+   error messages for invalid values.
+
+5. Map input values to the exact features and
+   column order used during Lab 11 model training.
+   Handle categorical one-hot encoding correctly.
+
+6. Display the predicted insurance charges clearly.
+
+7. Use a clean, professional and responsive design.
+
+8. Keep the application on a single page.
+
+9. Do not use API keys or external AI services.
+
+10. Provide the Flask source code and requirements.txt.
+
+11. Test the application with two valid examples
+    and one invalid example.
